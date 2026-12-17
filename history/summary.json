@@ -4,14 +4,14 @@
     "url": "$MY_SITE",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "jellyfin",
-    "status": "up",
-    "uptime": "97.59%",
+    "status": "down",
+    "uptime": "97.60%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "97.59%",
+    "uptimeYear": "97.60%",
     "time": 243,
-    "timeDay": 186,
+    "timeDay": 180,
     "timeWeek": 253,
     "timeMonth": 223,
     "timeYear": 243,
@@ -32,7 +32,8 @@
       "2026-08-12": 1385,
       "2026-08-13": 1291,
       "2026-08-14": 1028,
-      "2026-09-21": 206
+      "2026-09-21": 206,
+      "2026-12-17": 0
     }
   }
 ]
